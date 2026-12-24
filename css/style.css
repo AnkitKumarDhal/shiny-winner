@@ -37,3 +37,13 @@ section p {
 footer {
   font-size: 0.75em;
 }
+
+section {
+  width: 90%;
+  max-width: 720px;
+  margin: 12px auto;
+  padding: 20px;
+  border: 1px solid lightgray;
+  border-radius: 12px;
+  background: #ffffff;
+}
